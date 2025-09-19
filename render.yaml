@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: micro-spend-leak-finder
+    env: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
